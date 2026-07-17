@@ -1,0 +1,81 @@
+.vision-mission-section {
+  background: linear-gradient(180deg, rgba(15,15,26,1) 0%, rgba(26,26,46,1) 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.vm-orb {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(ellipse, rgba(168, 85, 247, 0.08) 0%, transparent 70%);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.vm-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+}
+
+.vm-card {
+  padding: 48px 36px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: var(--radius-lg);
+  transition: all var(--transition-normal);
+}
+
+.vm-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--primary-light);
+  box-shadow: 0 15px 40px rgba(108, 99, 255, 0.2);
+}
+
+.vm-icon-wrapper {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.vision-icon {
+  background: linear-gradient(135deg, #3B82F6 0%, #1D4ED8 100%);
+}
+
+.mission-icon {
+  background: linear-gradient(135deg, #EC4899 0%, #BE185D 100%);
+}
+
+.vm-card-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin-bottom: 16px;
+  letter-spacing: -0.5px;
+}
+
+.vm-card-text {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+  .vm-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .vm-card {
+    padding: 32px 24px;
+  }
+}
