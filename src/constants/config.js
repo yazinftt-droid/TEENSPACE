@@ -18,7 +18,7 @@ export const REGISTRATION_URL = "/register";
 
 export const CONTACT_INFO = {
   email: "teenspacethrissur@gmail.com",
-  phone: "+91 98765 43210",
+  phone: "+91 87140 43105",
   address: "Thrissur District, Kerala, India",
 };
 
@@ -26,7 +26,7 @@ export const SOCIAL_LINKS = {
   instagram: "https://instagram.com/teenspacethrissur",
   facebook: "https://facebook.com/teenspacethrissur",
   youtube: "https://youtube.com/@teenspacethrissur",
-  whatsapp: "https://wa.me/919876543210",
+  whatsapp: "https://wa.me/918714043105",
 };
 
 export const WISDOM_STUDENTS_LOGO =
